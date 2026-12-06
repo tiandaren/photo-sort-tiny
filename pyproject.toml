@@ -1,0 +1,13 @@
+[project]
+name = "photo-organizer"
+version = "5.2.0"
+description = "Lightweight CPU-only photo/video organizer, metadata/feature indexer, and AI-guided curation toolkit."
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10.3.0",
+    "pillow-heif>=0.16.0",
+    "opencv-python-headless>=4.9.0",
+    "numpy>=1.26.0",
+    "reverse-geocoder>=1.5.1",
+    "exifread>=3.0.0",
+]
