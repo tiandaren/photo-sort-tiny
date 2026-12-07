@@ -1,4 +1,4 @@
-"""Shared helpers for photo-organizer scripts.
+"""Shared helpers for photo-sort-tiny scripts.
 
 Single source of truth for: file-type classification, RAW/sidecar grouping, EXIF & filename
 timestamps, image loading (incl. RAW embedded previews), sharpness metric, fonts, and

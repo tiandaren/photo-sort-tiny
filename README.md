@@ -1,4 +1,4 @@
-# photo-organizer
+# photo-sort-tiny
 
 [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-社区认可-FEB005?style=flat-square&logo=linux&logoColor=white&labelColor=1c1c1c)](https://linux.do/)
 
@@ -72,14 +72,14 @@ PhotoLibrary/
 **方式一：通过 [skills.sh](https://skills.sh/) 一键安装（推荐）**
 
 ```bash
-npx skills add tiandaren/photo-organizer
+npx skills add tiandaren/photo-sort-tiny
 ```
 
 **方式二：手动克隆到 Agent 的 skills 目录**
 
 ```bash
-git clone https://github.com/tiandaren/photo-organizer.git ~/.agents/skills/photo-organizer
-cd ~/.agents/skills/photo-organizer
+git clone https://github.com/tiandaren/photo-sort-tiny.git ~/.agents/skills/photo-sort-tiny
+cd ~/.agents/skills/photo-sort-tiny
 uv sync
 ```
 
@@ -98,7 +98,7 @@ uv sync
 ## 仓库结构
 
 ```text
-photo-organizer/
+photo-sort-tiny/
 ├── SKILL.md                  # Agent 行为规范、安全红线与工作流说明
 ├── pyproject.toml            # 纯 CPU 依赖（Pillow / pillow-heif / opencv / exifread / reverse-geocoder）
 └── scripts/

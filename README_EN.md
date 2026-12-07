@@ -1,4 +1,4 @@
-# photo-organizer
+# photo-sort-tiny
 
 [![LINUX DO](https://img.shields.io/badge/LINUX%20DO-Community-FEB005?style=flat-square&logo=linux&logoColor=white&labelColor=1c1c1c)](https://linux.do/)
 
@@ -70,14 +70,14 @@ Requires Python `>= 3.11` and [`uv`](https://docs.astral.sh/uv/) (recommended).
 **Option A: One-command install via [skills.sh](https://skills.sh/) (recommended)**
 
 ```bash
-npx skills add tiandaren/photo-organizer
+npx skills add tiandaren/photo-sort-tiny
 ```
 
 **Option B: Manual install into your agent skills directory**
 
 ```bash
-git clone https://github.com/tiandaren/photo-organizer.git ~/.agents/skills/photo-organizer
-cd ~/.agents/skills/photo-organizer
+git clone https://github.com/tiandaren/photo-sort-tiny.git ~/.agents/skills/photo-sort-tiny
+cd ~/.agents/skills/photo-sort-tiny
 uv sync
 ```
 
@@ -96,7 +96,7 @@ Once installed, just ask your agent:
 ## Repository Structure
 
 ```text
-photo-organizer/
+photo-sort-tiny/
 ├── SKILL.md                  # Agent instructions, safety redlines & workflows
 ├── pyproject.toml            # Pure-CPU dependencies (Pillow, pillow-heif, opencv, exifread, reverse-geocoder)
 └── scripts/

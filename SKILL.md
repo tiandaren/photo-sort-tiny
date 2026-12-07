@@ -1,9 +1,9 @@
 ---
-name: photo-organizer
+name: photo-sort-tiny
 description: Lightweight CPU-only photo/video organizer and AI-guided curation skill (整理照片、相册分类、按事件/景点归档、选片、挑照片、九宫格、壁纸). Organizes media (incl. RAW + .xmp/.aae sidecars) into 2-level event/scene folders with crash-safe undo logs, builds a rich metadata/feature index (_meta/tags.json), and guides the multimodal AI to inspect packed Overview Contact Sheets, tag semantics, rename safely, and pick/export the best photos. Use when the user asks to organize, sort, index, tag, rename, cull, or pick photos in any directory.
 ---
 
-# Photo Organizer Skill (v5.2)
+# photo-sort-tiny (v5.2)
 
 Zero ML models, zero GPU. **You (the multimodal Agent) are the aesthetic & semantic brain**; the scripts only do CPU batch I/O, spatiotemporal EXIF/GPS clustering, objective cues, packed Overview Contact Sheets, and no-overwrite file moves/renames.
 
