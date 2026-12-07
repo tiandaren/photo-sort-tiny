@@ -21,7 +21,7 @@ Zero ML models, zero GPU. **You (the multimodal Agent) are the aesthetic & seman
 |---|---|
 | `<source_dir>` | Raw input folder (may equal `<output_dir>` for in-place organizing) |
 | `<output_dir>` | Organized library root |
-| `<work_dir>` | Scratch dir for manifest/sheets/naming/plan. **Must be outside both source and output** (scripts refuse otherwise). Use `<artifact_dir>/scratch/po_<YYYYMMDD_HHMM>` |
+| `<work_dir>` | Scratch dir for manifest/sheets/naming/plan. **Must be outside both source and output** (scripts refuse otherwise). E.g. `<artifact_dir>/scratch/po_<YYYYMMDD_HHMM>` or a temp folder like `/tmp/po_<YYYYMMDD_HHMM>` |
 
 Output layout:
 
@@ -64,7 +64,7 @@ How v5.2 clusters events:
 - **iPhone PNG screenshots**: any `.png` with empty camera `Make`/`Model` goes straight to `_杂图与截图/` even if it has `EXIF DateTimeOriginal`.
 
 Next:
-- Read `<work_dir>/events_summary.json` and view `<work_dir>/sheets/overview_*.jpg` with `read_file`.
+- Read `<work_dir>/events_summary.json` and view `<work_dir>/sheets/overview_*.jpg` with your image-viewing / file-reading tool (e.g. `read_file` / `Read`).
 - Write `<work_dir>/naming.json` (all keys optional; unspecified events fall back to `<start_date>_<GPS地名>`, monthly buckets fall back to `YYYY-MM_日常碎片`):
 
 ```json
@@ -166,7 +166,7 @@ uv run python scripts/index_photos.py --target-dir "<library>" --apply-tags "<wo
 For requests like *"挑 9 张适合发朋友圈的九宫格"*、*"找几张氛围感好的日落合照"*、*"选 6 张竖图做壁纸"*、*"把所有美食照筛出来"*:
 
 1. **Narrow with objective filters** (`--folder`, `--city`, `--camera`, `--orientation`, `--tone`, `--time-of-day`, `--hint`, `--tag`, `--min-sky`, `--min-green`, `--focal-min`, `--focal-max`, `--min-sharpness`, `--diverse-sec 60`) and render numbered Contact Sheets (`--limit 16 --sheet "<work_dir>/cand_1.jpg"`, or `--sheets-dir "<work_dir>/sheets"`). Note `--min-sharpness > 0` excludes RAW-only photos; always trust your own eyes on the Contact Sheets.
-2. **Inspect sheets with `read_file`** and judge composition, light/mood, expression, and variety. If fine detail matters, re-render finalists (`--ids A,B,C,D --sheet ...`, 4 tiles = larger).
+2. **Inspect sheets with your image-viewing tool (e.g. `read_file` / `Read`)** and judge composition, light/mood, expression, and variety. If fine detail matters, re-render finalists (`--ids A,B,C,D --sheet ...`, 4 tiles = larger).
 3. **Export by ID in the intended order** — `--ids` order becomes the `01_`, `02_`… filename prefix. Unknown IDs abort the export. Explain briefly why each shot was chosen.
 
 ```bash
